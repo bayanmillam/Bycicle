@@ -1,0 +1,99 @@
+.container{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 60px;
+}
+.about-title{
+    margin-top: 0 !important;
+    padding-top: 10px;
+}
+.about-content{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 700px;
+    border-radius: 50%;
+}
+.article{
+  flex: 1;
+  min-width: 75px;
+line-height: 1.8;
+text-align: right;
+font-weight: bold;
+font-size: 20px;
+
+}
+.img-about{
+  width: 150px;
+  height: 300px;
+  object-fit: cover;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+
+}
+.team-container{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap:20px;
+    padding: 20px;
+}
+.team-card{
+background: #f9f9f9;
+border-radius: 15px;
+padding: 20px;
+width: 250px;
+text-align: center;
+box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+transition: transform 0.3s ease;
+}
+.team-card:hover{
+    transform: translateY(-10px);
+}
+.team-card h3{
+    margin: 10px 0 5px;
+    color: #333;
+}
+.team-card p{
+    color: #777;
+    font-size: 14px;
+}
+.info-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    pad: 50px 0;
+}
+.circle-card{
+    width: 220px;
+    height: 220px;
+    background-color: #ffffff;
+    border: 2px solid #3498db;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    transition: all 0.4s ease;
+    cursor: default;
+}
+.circle-card:hover{
+    background-color: #3498db;
+    color: white;
+    transform: scale(1.1);
+}
+.circle-card h4{
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+}
+.circle-card p{
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
